@@ -28,13 +28,16 @@ Since an empty string reads the same forward and backward, it is a palindrome.
 let data = "A man, a plan, a canal: Panama";
 
 const checkPalindrome = (s) => {
-  let details = s
-    .trim(" ")
-    .replace(/[^a-zA-Z0-9 ]/g, "")
-    .split(" ")
-    .join("");
-  let newVariable = details.split("").reverse().join("");
-  return details.toLowerCase() === newVariable.toLowerCase();
+  let num = 121;
+  let d = num.reverse();
+  console.log(d, "number");
+  // let details = s
+  //   .trim(" ")
+  //   .replace(/[^a-zA-Z0-9 ]/g, "")
+  //   .split(" ")
+  //   .join("");
+  // let newVariable = details.split("").reverse().join("");
+  // return details.toLowerCase() === newVariable.toLowerCase();
 };
 
 console.log(checkPalindrome(data));
